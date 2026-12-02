@@ -1,0 +1,8 @@
+answer = input("Give me a sentence:")
+print(f"Your character count is: {len(answer)}")
+print(f"Your word count is: {len(answer.split())}") 
+answer_set= set(answer.split())
+print(f"Your unique words are: {answer_set}")  
+#print("Your longest word is: ", max(answer.split(), key=len))
+longest_word= max(answer.split(), key=len)
+print(f"Your longest word is: {longest_word}")
